@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/assets/screenshots/workbench.png" alt="GitCode: repository navigation, commit graph, and working tree changes" width="1200" />
+  <img src="docs/assets/screenshots/workbench.en.png" alt="GitCode in English with the Islands Dark theme: repository navigation, commit graph, and working tree changes" width="1200" />
 </p>
 
 ## Quick start
@@ -73,7 +73,7 @@ If conflicts occur, open the affected files, resolve and mark them as resolved, 
 
 <details>
   <summary>View the GitFlow panel</summary>
-  <p><img src="docs/assets/screenshots/gitflow.png" alt="GitCode GitFlow panel" width="1200" /></p>
+  <p><img src="docs/assets/screenshots/gitflow.en.png" alt="GitCode GitFlow panel in English with the Islands Dark theme" width="1200" /></p>
 </details>
 
 ## Guides and feedback
