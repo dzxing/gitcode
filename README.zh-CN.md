@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/assets/screenshots/workbench.png" alt="GitCode：仓库导航、提交关系图与工作区变更" width="1200" />
+  <img src="docs/assets/screenshots/workbench.zh-CN.png" alt="GitCode 简体中文界面，Islands Dark 主题：仓库导航、提交关系图与工作区变更" width="1200" />
 </p>
 
 ## 快速开始
@@ -73,7 +73,7 @@ WSL 下使用 `bun run desktop:wsl` 启动。其他环境和打包命令见[开�
 
 <details>
   <summary>查看 GitFlow 界面</summary>
-  <p><img src="docs/assets/screenshots/gitflow.png" alt="GitCode GitFlow 操作面板" width="1200" /></p>
+  <p><img src="docs/assets/screenshots/gitflow.zh-CN.png" alt="GitCode 简体中文 GitFlow 操作面板，Islands Dark 主题" width="1200" /></p>
 </details>
 
 ## 文档与反馈
